@@ -1,4 +1,10 @@
 package spring.code.project.stockproject.dto;
 
-public class StockResponseDTO {
-}
+import lombok.Builder;
+
+@Builder
+public record StockResponseDTO (
+        String symbol,
+        Double price,
+        String latestTradingDay
+) {}
